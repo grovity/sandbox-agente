@@ -1,0 +1,10 @@
+{
+  "name": "sandbox-agente",
+  "version": "1.0.0",
+  "description": "Repositorio de prueba con utilidades de días hábiles",
+  "main": "lib/dias-habiles.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
