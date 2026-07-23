@@ -1,0 +1,11 @@
+{
+  "name": "sandbox-agente",
+  "version": "0.1.0",
+  "description": "Utilidades de calendario y festivos para Pantera Makers",
+  "type": "commonjs",
+  "main": "lib/festivos.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
