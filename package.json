@@ -1,0 +1,13 @@
+{
+  "name": "sandbox-agente",
+  "version": "1.0.0",
+  "description": "Utilidades para calcular días hábiles considerando festivos.",
+  "main": "lib/dias-habiles.js",
+  "bin": {
+    "dias-habiles": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

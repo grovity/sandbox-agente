@@ -1,0 +1,20 @@
+[
+  { "fecha": "2024-01-01", "nombre": "Año Nuevo" },
+  { "fecha": "2024-01-08", "nombre": "Día de los Reyes Magos" },
+  { "fecha": "2024-03-25", "nombre": "Día de San José" },
+  { "fecha": "2024-03-28", "nombre": "Jueves Santo" },
+  { "fecha": "2024-03-29", "nombre": "Viernes Santo" },
+  { "fecha": "2024-05-01", "nombre": "Día del Trabajo" },
+  { "fecha": "2024-05-13", "nombre": "Ascensión del Señor" },
+  { "fecha": "2024-06-03", "nombre": "Corpus Christi" },
+  { "fecha": "2024-06-10", "nombre": "Sagrado Corazón" },
+  { "fecha": "2024-07-01", "nombre": "San Pedro y San Pablo" },
+  { "fecha": "2024-07-20", "nombre": "Día de la Independencia" },
+  { "fecha": "2024-08-07", "nombre": "Batalla de Boyacá" },
+  { "fecha": "2024-08-19", "nombre": "Asunción de la Virgen" },
+  { "fecha": "2024-10-14", "nombre": "Día de la Raza" },
+  { "fecha": "2024-11-04", "nombre": "Día de Todos los Santos" },
+  { "fecha": "2024-11-11", "nombre": "Independencia de Cartagena" },
+  { "fecha": "2024-12-08", "nombre": "Inmaculada Concepción" },
+  { "fecha": "2024-12-25", "nombre": "Navidad" }
+]
