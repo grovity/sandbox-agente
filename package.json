@@ -1,0 +1,11 @@
+{
+  "name": "sandbox-agente",
+  "version": "1.0.0",
+  "description": "Servicio de deteccion de sesiones para envio de recordatorios en ventana de 24h",
+  "type": "commonjs",
+  "main": "src/reminderService.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
