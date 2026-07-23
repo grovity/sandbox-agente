@@ -1,4 +1,3 @@
 # sandbox-agente
 
-
-Este es el repositoro de prueeba
+Este es el repositorio de prueba
